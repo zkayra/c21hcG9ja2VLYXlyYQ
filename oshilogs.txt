@@ -12,7 +12,90 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Kayra =====
-[1]Kayra       |09:36:40 | 30-11-2026| dashboard ERROR: dashboard http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Kayra       |17:09:12 | 01-12-2026| login OK @kayrazerliana | score=3720 rank=2145
+[1]Kayra       |17:09:12 | 01-12-2026| serverTime=2026-12-01T17:09:12.000Z local=2026-12-01T17:09:12.789Z
+--> [1]Kayra menjalankan: Claim Daily
+[1]Kayra       |17:09:14 | 01-12-2026| daily: OK +10 poin score=3730
+--> [1]Kayra menjalankan: Auto All Tasks (18 pending)
+[1]Kayra       |17:09:16 | 01-12-2026| [1/18] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127811867787864628
+[1]Kayra       |17:09:16 | 01-12-2026| delay 10s...
+[1]Kayra       |17:09:27 | 01-12-2026| [2/18] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127811874485583723
+[1]Kayra       |17:09:27 | 01-12-2026| delay 10s...
+[1]Kayra       |17:09:39 | 01-12-2026| [3/18] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127811915279791987
+[1]Kayra       |17:09:39 | 01-12-2026| delay 10s...
+[1]Kayra       |17:09:51 | 01-12-2026| [4/18] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127811956852231836
+[1]Kayra       |17:09:51 | 01-12-2026| delay 10s...
+[1]Kayra       |17:10:03 | 01-12-2026| [5/18] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812049709577908
+[1]Kayra       |17:10:03 | 01-12-2026| delay 10s...
+[1]Kayra       |17:10:14 | 01-12-2026| [6/18] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812059789679976
+[1]Kayra       |17:10:14 | 01-12-2026| delay 10s...
+[1]Kayra       |17:10:26 | 01-12-2026| [7/18] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812196577070960
+[1]Kayra       |17:10:26 | 01-12-2026| delay 10s...
+[1]Kayra       |17:10:38 | 01-12-2026| [8/18] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812345688859788
+[1]Kayra       |17:10:38 | 01-12-2026| delay 10s...
+[1]Kayra       |17:10:49 | 01-12-2026| [9/18] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812122834465236
+[1]Kayra       |17:10:49 | 01-12-2026| delay 10s...
+[1]Kayra       |17:11:01 | 01-12-2026| [10/18] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812427032007074
+[1]Kayra       |17:11:01 | 01-12-2026| delay 10s...
+[1]Kayra       |17:11:12 | 01-12-2026| [11/18] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812450091157021
+[1]Kayra       |17:11:12 | 01-12-2026| delay 10s...
+[1]Kayra       |17:11:24 | 01-12-2026| [12/18] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812372873864614
+[1]Kayra       |17:11:24 | 01-12-2026| delay 10s...
+[1]Kayra       |17:11:36 | 01-12-2026| [13/18] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812413802919607
+[1]Kayra       |17:11:36 | 01-12-2026| delay 10s...
+[1]Kayra       |17:11:48 | 01-12-2026| [14/18] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812563726887417
+[1]Kayra       |17:11:48 | 01-12-2026| delay 10s...
+[1]Kayra       |17:11:59 | 01-12-2026| [15/18] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812675948548482
+[1]Kayra       |17:11:59 | 01-12-2026| delay 10s...
+[1]Kayra       |17:12:11 | 01-12-2026| [16/18] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812417976165320
+[1]Kayra       |17:12:11 | 01-12-2026| delay 10s...
+[1]Kayra       |17:12:23 | 01-12-2026| [17/18] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812639468704849
+[1]Kayra       |17:12:23 | 01-12-2026| delay 10s...
+[1]Kayra       |17:12:35 | 01-12-2026| [18/18] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/kayrazerliana/status/2127812710395499087
+[1]Kayra       |17:12:35 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Kayra       |17:12:36 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/kayrazerliana/status/2127812717763543729
+--> [1]Kayra menjalankan: Watch Anime
+[1]Kayra       |17:12:36 | 01-12-2026| watch: semua video sudah completed
+--> [1]Kayra menjalankan: Read Article
+[1]Kayra       |17:12:37 | 01-12-2026| news: 35/35 artikel selesai dibaca
+[1]Kayra       |17:12:37 | 01-12-2026| mint eligibility: {"userId":"1694919689150058496","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Kayra       |17:12:37 | 01-12-2026| news: semua artikel sudah dibaca
+--> [1]Kayra menjalankan: Quiz Anime
+--> [1]Kayra menjalankan: Music Missions (realtime, bisa lama!)
+[1]Kayra       |17:12:39 | 01-12-2026| music: kedua misi sudah tercapai, stop
+[1]Kayra       |17:12:39 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Kayra       |17:12:39 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Kayra       |17:12:39 | 01-12-2026| mission anime-completed-3: sudah diklaim
+--> [1]Kayra menjalankan: Claim Missions
+[1]Kayra       |17:12:39 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Kayra       |17:12:39 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Kayra       |17:12:39 | 01-12-2026| mission anime-completed-3: sudah diklaim
+--> [1]Kayra menjalankan: Check Eligibility
+
+--- eligibility [1]Kayra ---
+  @kayrazerliana | score=3720 rank=2145
+  tasks    [####----------------] 4/22
+  mission  music-listens-10:      claimed
+  mission  music-minutes-30:      claimed
+  mission  anime-completed-3:     claimed
+  quiz     [?]
+  watch    [####################] 22/17
+  music    [#################---] 11/13
+  artikel  [####################] 35/35
+  mint: requirementsMet=false mintOpen=false discord=true
+
+--> [1]Kayra menjalankan: Read Manga
+[1]Kayra       |17:12:42 | 01-12-2026| manga: 0/13 chapter belum completed
+--> [1]Kayra menjalankan: Get Gift
+[1]Kayra       |17:12:44 | 01-12-2026| gift: 3/12 belum diterima
+[1]Kayra       |17:12:44 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kayra       |17:12:47 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kayra       |17:12:49 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+--> [1]Kayra menjalankan: Setup Profile
+[1]Kayra       |17:12:52 | 01-12-2026| profile: bio="https://x.com/kayrazerliana" fav=yuki rewardAt=1791684613
+[1]Kayra       |17:12:52 | 01-12-2026| profile: bonus sudah diklaim, skip
+--> [1]Kayra menjalankan: Bind Wallet
+[1]Kayra       |17:12:53 | 01-12-2026| wallet: sudah terikat GfnoesXQJt... (solana)
 
 == RINGKASAN ==
-- Kayra: daily=- | tasks OK 0/0
+- Kayra: daily=claimed | tasks OK 19/19 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
