@@ -12,58 +12,72 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Kayra =====
-[1]Kayra       |22:32:12 | 02-12-2026| login OK @kayrazerliana | score=4000 rank=1492
-[1]Kayra       |22:32:12 | 02-12-2026| serverTime=2026-12-02T22:32:12.000Z local=2026-12-02T22:32:12.229Z
+[1]Kayra       |01:52:28 | 04-12-2026| login OK @kayrazerliana | score=4020 rank=1503
+[1]Kayra       |01:52:28 | 04-12-2026| serverTime=2026-12-04T01:52:28.000Z local=2026-12-04T01:52:28.681Z
 --> [1]Kayra menjalankan: Claim Daily
-[1]Kayra       |22:32:13 | 02-12-2026| daily: sudah klaim (already=true) score=4000
---> [1]Kayra menjalankan: Auto All Tasks (2 pending)
-[1]Kayra       |22:32:15 | 02-12-2026| [1/2] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/kayrazerliana/status/2128255619777879159
-[1]Kayra       |22:32:15 | 02-12-2026| delay 10s...
-[1]Kayra       |22:32:26 | 02-12-2026| [2/2] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/kayrazerliana/status/2128255667433229171
-[1]Kayra       |22:32:26 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Kayra       |22:32:27 | 02-12-2026| [1/1] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128198907155145 | proof=https://x.com/kayrazerliana/status/2128255748565560003
+[1]Kayra       |01:52:30 | 04-12-2026| daily: OK +10 poin score=4030
+--> [1]Kayra menjalankan: Auto All Tasks (8 pending)
+[1]Kayra       |01:52:31 | 04-12-2026| [1/8] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/kayrazerliana/status/2128668271806846497
+[1]Kayra       |01:52:31 | 04-12-2026| delay 10s...
+[1]Kayra       |01:52:42 | 04-12-2026| [2/8] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/kayrazerliana/status/2128668473804997203
+[1]Kayra       |01:52:42 | 04-12-2026| delay 10s...
+[1]Kayra       |01:52:54 | 04-12-2026| [3/8] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/kayrazerliana/status/2128668270506295081
+[1]Kayra       |01:52:54 | 04-12-2026| delay 10s...
+[1]Kayra       |01:53:05 | 04-12-2026| [4/8] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/kayrazerliana/status/2128668258980143486
+[1]Kayra       |01:53:05 | 04-12-2026| delay 10s...
+[1]Kayra       |01:53:16 | 04-12-2026| [5/8] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/kayrazerliana/status/2128668339915905604
+[1]Kayra       |01:53:16 | 04-12-2026| delay 10s...
+[1]Kayra       |01:53:28 | 04-12-2026| [6/8] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/kayrazerliana/status/2128668358967625976
+[1]Kayra       |01:53:28 | 04-12-2026| delay 10s...
+[1]Kayra       |01:53:39 | 04-12-2026| [7/8] 230fa3a0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/kayrazerliana/status/2128668582049888192
+[1]Kayra       |01:53:39 | 04-12-2026| delay 10s...
+[1]Kayra       |01:53:51 | 04-12-2026| [8/8] ea5cf843 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/kayrazerliana/status/2128668663766360414
+[1]Kayra       |01:53:51 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Kayra       |01:53:52 | 04-12-2026| [1/1] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128549429145993 | proof=https://x.com/kayrazerliana/status/2128668645675809043
 --> [1]Kayra menjalankan: Watch Anime
-[1]Kayra       |22:32:27 | 02-12-2026| watch: semua video sudah completed
+[1]Kayra       |01:53:52 | 04-12-2026| watch: semua video sudah completed
 --> [1]Kayra menjalankan: Read Article
-[1]Kayra       |22:32:28 | 02-12-2026| news: 35/35 artikel selesai dibaca
-[1]Kayra       |22:32:29 | 02-12-2026| mint eligibility: {"userId":"1694919689150058496","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Kayra       |22:32:29 | 02-12-2026| news: semua artikel sudah dibaca
+[1]Kayra       |01:53:53 | 04-12-2026| news: 35/38 artikel selesai dibaca
+[1]Kayra       |01:53:54 | 04-12-2026| mint eligibility: {"userId":"1694919689150058496","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Kayra       |01:54:00 | 04-12-2026| news [1/3] oshi-claim-how-to-2026-12: OK completed=36
+[1]Kayra       |01:54:08 | 04-12-2026| news [2/3] oshi-cashtag-on-x-2026-12: OK completed=37
+[1]Kayra       |01:54:16 | 04-12-2026| news [3/3] oshi-cashback-swap-2026-12: OK completed=38
 --> [1]Kayra menjalankan: Quiz Anime
 --> [1]Kayra menjalankan: Music Missions (realtime, bisa lama!)
-[1]Kayra       |22:32:30 | 02-12-2026| music: kedua misi sudah tercapai, stop
-[1]Kayra       |22:32:30 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Kayra       |22:32:30 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Kayra       |22:32:30 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Kayra       |01:54:19 | 04-12-2026| music: kedua misi sudah tercapai, stop
+[1]Kayra       |01:54:19 | 04-12-2026| mission music-listens-10: sudah diklaim
+[1]Kayra       |01:54:19 | 04-12-2026| mission music-minutes-30: sudah diklaim
+[1]Kayra       |01:54:19 | 04-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Kayra menjalankan: Claim Missions
-[1]Kayra       |22:32:30 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Kayra       |22:32:30 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Kayra       |22:32:30 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Kayra       |01:54:19 | 04-12-2026| mission music-listens-10: sudah diklaim
+[1]Kayra       |01:54:19 | 04-12-2026| mission music-minutes-30: sudah diklaim
+[1]Kayra       |01:54:19 | 04-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Kayra menjalankan: Check Eligibility
 
 --- eligibility [1]Kayra ---
-  @kayrazerliana | score=4000 rank=1492
-  tasks    [##################--] 19/21
+  @kayrazerliana | score=4020 rank=1503
+  tasks    [############--------] 13/21
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
   quiz     [?]
   watch    [####################] 22/17
   music    [#################---] 11/13
-  artikel  [####################] 35/35
+  artikel  [####################] 38/38
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Kayra menjalankan: Read Manga
-[1]Kayra       |22:32:33 | 02-12-2026| manga: 0/13 chapter belum completed
+[1]Kayra       |01:54:22 | 04-12-2026| manga: 0/13 chapter belum completed
 --> [1]Kayra menjalankan: Get Gift
-[1]Kayra       |22:32:35 | 02-12-2026| gift: 3/12 belum diterima
-[1]Kayra       |22:32:35 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Kayra       |22:32:38 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Kayra       |22:32:40 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kayra       |01:54:23 | 04-12-2026| gift: 3/12 belum diterima
+[1]Kayra       |01:54:24 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kayra       |01:54:26 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kayra       |01:54:29 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Kayra menjalankan: Setup Profile
-[1]Kayra       |22:32:43 | 02-12-2026| profile: bio="https://x.com/kayrazerliana" fav=yuki rewardAt=1791684613
-[1]Kayra       |22:32:43 | 02-12-2026| profile: bonus sudah diklaim, skip
+[1]Kayra       |01:54:31 | 04-12-2026| profile: bio="https://x.com/kayrazerliana" fav=yuki rewardAt=1791684613
+[1]Kayra       |01:54:31 | 04-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Kayra menjalankan: Bind Wallet
-[1]Kayra       |22:32:43 | 02-12-2026| wallet: sudah terikat GfnoesXQJt... (solana)
+[1]Kayra       |01:54:32 | 04-12-2026| wallet: sudah terikat GfnoesXQJt... (solana)
 
 == RINGKASAN ==
-- Kayra: daily=already | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Kayra: daily=claimed | tasks OK 9/9 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 3 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
